@@ -13,13 +13,13 @@ export default function Footer() {
             </p>
             <div className="flex gap-3 mt-4">
               <Link href="#" className="text-icon-on-fill hover:text-brand-400 transition">
-                <Icon name="TwitterIcon" size="lg" />
+                <Icon name="GlobeAltIcon" size="lg" />
               </Link>
               <Link href="#" className="text-icon-on-fill hover:text-brand-400 transition">
-                <Icon name="FacebookIcon" size="lg" />
+                <Icon name="ShareIcon" size="lg" />
               </Link>
               <Link href="#" className="text-icon-on-fill hover:text-brand-400 transition">
-                <Icon name="InstagramIcon" size="lg" />
+                <Icon name="ChatBubbleLeftIcon" size="lg" />
               </Link>
             </div>
           </div>

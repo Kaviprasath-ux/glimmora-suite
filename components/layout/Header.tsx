@@ -12,7 +12,7 @@ export default function Header() {
         </Link>
         <nav className="hidden md:flex gap-8">
           <Link href="/rooms" className="text-body hover:text-brand-500 transition flex items-center gap-1">
-            <Icon name="BedDoubleIcon" size="sm" />
+            <Icon name="HomeIcon" size="sm" />
             Rooms
           </Link>
           <Link href="/facilities" className="text-body hover:text-brand-500 transition flex items-center gap-1">

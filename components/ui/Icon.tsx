@@ -1,7 +1,7 @@
 import * as OutlineIcons from '@heroicons/react/24/outline';
 import * as SolidIcons from '@heroicons/react/24/solid';
 
-type IconName = keyof typeof OutlineIcons | keyof typeof SolidIcons;
+export type IconName = keyof typeof OutlineIcons | keyof typeof SolidIcons;
 type IconVariant = 'outline' | 'solid';
 type IconSize = 'sm' | 'md' | 'lg' | 'xl';
 
